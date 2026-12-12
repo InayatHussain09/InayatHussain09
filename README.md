@@ -22,7 +22,7 @@ Senior Offensive Security Engineer · Red Team Operator · Security Researcher
 
 ## About
 
-Self-taught **Senior Offensive Security Engineer and Red Team Operator** with 9 years of hands-on experience across offensive security, penetration testing, adversary simulation, vulnerability research, and security engineering.
+Self-taught **Senior Offensive Security Engineer and Red Team Operator** with 8 years of hands-on experience across offensive security, penetration testing, adversary simulation, vulnerability research, and security engineering.
 
 I combine offensive operations with software development and low-level security research, focusing on understanding systems, discovering weaknesses, engineering capabilities, and developing specialized security tools.
 
