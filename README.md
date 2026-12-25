@@ -2,16 +2,16 @@
 <div align="center">
 
 <a href="https://github.com/InayatHussain09">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,35:0B1930,70:123B58,100:00C6D7&height=200&section=header&text=INAYAT%20HUSSAIN&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=RED%20TEAM%20%7C%20PENETRATION%20TESTING%20%7C%20CYBER%20INTELLIGENCE&descSize=13&descAlignY=62" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,30:0B1930,65:123B58,100:00C6D7&height=200&section=header&text=INAYAT%20HUSSAIN&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=RED%20TEAM%20%7C%20PENETRATION%20TESTING%20%7C%20CYBER%20INTELLIGENCE&descSize=13&descAlignY=62" width="100%" />
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=1000&color=00D9F5&center=true&vCenter=true&width=850&lines=Senior+Penetration+Tester;Red+Team+Operator+%7C+Adversary+Simulation;OSINT+Investigator+%7C+Cyber+Threat+Intelligence;Offensive+Security+Engineer;Cybersecurity+Leader+%26+Community+Builder" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=1000&color=00D9F5&center=true&vCenter=true&width=850&lines=Senior+Penetration+Tester;Red+Team+Operator+%7C+Adversary+Simulation;OSINT+Investigator+%7C+Cyber+Threat+Intelligence;Offensive+Security+Engineer;Cybersecurity+Leader+%26+Advisor" />
 
-**CEO & CISO @ Black Eagle Group**
+**Chief Executive Officer & Chief Operating Officer @ Black Eagle Group**
 
-Senior Penetration Tester · Red Team Operator · OSINT Investigator · Threat Intelligence
+Senior Penetration Tester · Red Team Operator · Offensive Security Engineer · OSINT Investigator · Cybersecurity Leader & Advisor
 
-[LinkedIn](https://linkedin.com/in/inayat-hussain09/) · [GitHub](https://github.com/InayatHussain09) · [Black Eagle Group](https://www.linkedin.com/company/145420346/) · [CyberSec Pakistan](https://www.linkedin.com/company/145229238/) · [CyberSec International](https://www.linkedin.com/company/145592060/)
+[LinkedIn](https://linkedin.com/in/inayat-hussain-chohan/) · [GitHub](https://github.com/InayatHussain09) · [Black Eagle Group](https://www.linkedin.com/company/145420346/) · [CyberSec Pakistan](https://www.linkedin.com/company/145229238/) · [CyberSec International](https://www.linkedin.com/company/145592060/)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=InayatHussain09&style=flat-square&color=00C6D7)
 
@@ -21,7 +21,7 @@ Senior Penetration Tester · Red Team Operator · OSINT Investigator · Threat I
 
 ## About
 
-Self-taught **Senior Penetration Tester, Red Team Operator, and Offensive Security Engineer** with 8 years of hands-on experience across offensive security, penetration testing, adversary simulation, security assessments, and cybersecurity research.
+Self-taught **Senior Penetration Tester, Red Team Operator, Offensive Security Engineer, and Cybersecurity Leader & Advisor** with 8 years of hands-on experience across offensive security, penetration testing, adversary simulation, OSINT investigations, and cyber threat intelligence.
 
 My professional focus combines offensive security operations, advanced penetration testing, open-source intelligence investigations, and threat intelligence to identify security weaknesses, assess organizational exposure, investigate digital footprints, and strengthen security capabilities.
 
@@ -29,7 +29,7 @@ My professional focus combines offensive security operations, advanced penetrati
 
 - **Advanced Red Team Operations & Adversary Simulation**
 - **Senior Penetration Testing & Offensive Security Assessments**
-- **Web Application, API, Network & Infrastructure Security**
+- **Web Application, API, Network & Cloud Security**
 - **Active Directory & Enterprise Security Assessments**
 - **OSINT Investigations & Digital Footprint Intelligence**
 - **Cyber Threat Intelligence & Adversary TTP Analysis**
@@ -43,23 +43,31 @@ My professional focus combines offensive security operations, advanced penetrati
 
 ## Leadership & Entrepreneurship
 
-### Chief Executive Officer & Chief Information Security Officer — Black Eagle Group
+### Chief Executive Officer & Chief Operating Officer — Black Eagle Group
 
-*June 2026 – Present*
+*June 2026 – Present | Karachi, Sindh, Pakistan*
 
-Leading Black Eagle Group's strategic direction, executive operations, cybersecurity initiatives, and organizational development.
+Leading Black Eagle Group's strategic direction, executive operations, organizational development, and business growth across cybersecurity, artificial intelligence, and enterprise technology.
 
-- Corporate strategy, executive leadership, and business development.
-- Cybersecurity strategy and enterprise security solutions.
-- Offensive security operations and proprietary security frameworks.
-- AI-driven technologies, intelligent systems, and agentic AI research.
-- Product engineering, technical development, and strategic partnerships.
+**Key Responsibilities:**
 
-### Co-Founder — Black Eagle Group
+- Corporate strategy, business development, and executive leadership.
+- Organizational management, operational efficiency, and strategic partnerships.
+- Cybersecurity research, enterprise security solutions, and proprietary product development.
+- AI-driven technologies, intelligent systems, and agentic AI initiatives.
+- Product engineering, automation, and open-source innovation.
+- Team development and international business relationships.
+
+### Founder — Black Eagle Group
 
 *March 2026 – May 2026*
 
-Contributed to the company's early foundation, strategic planning, technology development, and initial research and product initiatives.
+Founded Black Eagle Group, contributing to its early-stage establishment, strategic direction, technology development, and organizational foundation.
+
+- Identified real-world challenges across cybersecurity, artificial intelligence, and enterprise technology.
+- Initiated product development, research initiatives, and long-term business strategies.
+- Contributed to the initial organizational structure and business vision.
+- Helped establish the technical and operational foundations of the venture.
 
 [Explore Black Eagle Group](https://www.linkedin.com/company/145420346/)
 
@@ -67,7 +75,7 @@ Contributed to the company's early foundation, strategic planning, technology de
 
 ### Chief Executive Officer & Global Lead — CyberSec International
 
-*December 2026 – Present*
+*December 2026 – Present | Pakistan · Hybrid*
 
 Leading CyberSec International's global vision, strategic direction, organizational development, and expansion of an international cybersecurity ecosystem.
 
@@ -89,7 +97,7 @@ Founded CyberSec International with the vision of building an independent global
 
 ### Chief Executive Officer | Community Lead — CyberSec Pakistan
 
-*May 2026 – Present*
+*May 2026 – Present | Pakistan · Hybrid*
 
 Leading the vision, strategic direction, executive operations, and nationwide growth of CyberSec Pakistan.
 
