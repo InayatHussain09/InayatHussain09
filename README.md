@@ -1,18 +1,17 @@
+
 <div align="center">
 
 <a href="https://github.com/InayatHussain09">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:102A43,100:00C6D7&height=190&section=header&text=INAYAT%20HUSSAIN&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=OFFENSIVE%20SECURITY%20%7C%20RED%20TEAM%20%7C%20SECURITY%20RESEARCH&descSize=13&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,35:0B1930,70:123B58,100:00C6D7&height=200&section=header&text=INAYAT%20HUSSAIN&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=RED%20TEAM%20%7C%20PENETRATION%20TESTING%20%7C%20CYBER%20INTELLIGENCE&descSize=13&descAlignY=62" width="100%" />
 </a>
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=00D9F5&center=true&vCenter=true&width=750&lines=Senior+Offensive+Security+Engineer;Red+Team+Operator;Malware+%26+Exploit+Developer;0-Day+%26+Vulnerability+Researcher;Building+Offensive+Security+Capabilities" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=1000&color=00D9F5&center=true&vCenter=true&width=850&lines=Senior+Penetration+Tester;Red+Team+Operator+%7C+Adversary+Simulation;OSINT+Investigator+%7C+Cyber+Threat+Intelligence;Offensive+Security+Engineer;Cybersecurity+Leader+%26+Community+Builder" />
 
 **CEO & CISO @ Black Eagle Group**
 
-Senior Offensive Security Engineer · Red Team Operator · Security Researcher
+Senior Penetration Tester · Red Team Operator · OSINT Investigator · Threat Intelligence
 
-[LinkedIn](https://linkedin.com/in/inayat-hussain09/) · [GitHub](https://github.com/InayatHussain09) · [Black Eagle Group](https://www.linkedin.com/company/145420346/)
+[LinkedIn](https://linkedin.com/in/inayat-hussain09/) · [GitHub](https://github.com/InayatHussain09) · [Black Eagle Group](https://www.linkedin.com/company/145420346/) · [CyberSec Pakistan](https://www.linkedin.com/company/145229238/) · [CyberSec International](https://www.linkedin.com/company/145592060/)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=InayatHussain09&style=flat-square&color=00C6D7)
 
@@ -22,34 +21,41 @@ Senior Offensive Security Engineer · Red Team Operator · Security Researcher
 
 ## About
 
-Self-taught **Senior Offensive Security Engineer and Red Team Operator** with 8 years of hands-on experience across offensive security, penetration testing, adversary simulation, vulnerability research, and security engineering.
+Self-taught **Senior Penetration Tester, Red Team Operator, and Offensive Security Engineer** with 8 years of hands-on experience across offensive security, penetration testing, adversary simulation, security assessments, and cybersecurity research.
 
-I combine offensive operations with software development and low-level security research, focusing on understanding systems, discovering weaknesses, engineering capabilities, and developing specialized security tools.
+My professional focus combines offensive security operations, advanced penetration testing, open-source intelligence investigations, and threat intelligence to identify security weaknesses, assess organizational exposure, investigate digital footprints, and strengthen security capabilities.
 
-- Advanced Red Team Operations & Adversary Simulation
-- Web, API, Network & Cloud Security
-- Active Directory & Windows Security
-- Reverse Engineering & Vulnerability Research
-- Malware & Exploit Development
-- OSINT & Threat Intelligence
+### Primary Areas of Expertise
+
+- **Advanced Red Team Operations & Adversary Simulation**
+- **Senior Penetration Testing & Offensive Security Assessments**
+- **Web Application, API, Network & Infrastructure Security**
+- **Active Directory & Enterprise Security Assessments**
+- **OSINT Investigations & Digital Footprint Intelligence**
+- **Cyber Threat Intelligence & Adversary TTP Analysis**
+- **GEOINT, Maritime & Aviation Intelligence**
+- **Security Research, Reconnaissance & Automation**
+- **Security Tool Engineering & Development**
 
 **20+ open-source security tools developed.**
 
+---
+
 ## Leadership & Entrepreneurship
 
-**Chief Executive Officer & Chief Information Security Officer — Black Eagle Group**
+### Chief Executive Officer & Chief Information Security Officer — Black Eagle Group
 
 *June 2026 – Present*
 
-Founded and lead Black Eagle Group, driving its strategic direction, organizational development, and technology initiatives.
+Leading Black Eagle Group's strategic direction, executive operations, cybersecurity initiatives, and organizational development.
 
 - Corporate strategy, executive leadership, and business development.
 - Cybersecurity strategy and enterprise security solutions.
-- Offensive security research and proprietary security frameworks.
+- Offensive security operations and proprietary security frameworks.
 - AI-driven technologies, intelligent systems, and agentic AI research.
 - Product engineering, technical development, and strategic partnerships.
 
-**Co-Founder — Black Eagle Group**
+### Co-Founder — Black Eagle Group
 
 *March 2026 – May 2026*
 
@@ -59,11 +65,61 @@ Contributed to the company's early foundation, strategic planning, technology de
 
 ---
 
+### Chief Executive Officer & Global Lead — CyberSec International
+
+*December 2026 – Present*
+
+Leading CyberSec International's global vision, strategic direction, organizational development, and expansion of an international cybersecurity ecosystem.
+
+- Building and coordinating international chapters, regional leadership structures, and specialized cybersecurity technical communities.
+- Connecting students, professionals, researchers, and industry leaders worldwide.
+- Driving international partnerships, global community development, conferences, and knowledge-sharing initiatives.
+- Establishing cross-border collaboration with academic institutions and industry professionals.
+- Expanding access to cybersecurity education and strengthening the global cybersecurity ecosystem.
+
+### Founder — CyberSec International
+
+*October 2026 – December 2026*
+
+Founded CyberSec International with the vision of building an independent global cybersecurity ecosystem connecting students, professionals, researchers, and industry leaders through collaboration, education, and community-driven initiatives.
+
+[Explore CyberSec International](https://www.linkedin.com/company/145592060/)
+
+---
+
+### Chief Executive Officer | Community Lead — CyberSec Pakistan
+
+*May 2026 – Present*
+
+Leading the vision, strategic direction, executive operations, and nationwide growth of CyberSec Pakistan.
+
+- Building and leading a structured national cybersecurity community through regional leadership and university ambassadorships.
+- Establishing industry and academic partnerships.
+- Driving organizational development, strategic collaborations, and educational initiatives.
+- Connecting students, cybersecurity professionals, researchers, and industry leaders across Pakistan.
+- Creating professional opportunities and strengthening Pakistan's cybersecurity ecosystem through practical learning and community empowerment.
+
+### Founder — CyberSec Pakistan
+
+*January 2026 – May 2026*
+
+Founded and independently established CyberSec Pakistan, building its vision, foundation, organizational structure, and community ecosystem from the ground up.
+
+- Established the community's initial direction, identity, and operational framework.
+- Developed its early community structure and leadership foundations.
+- Initiated educational and knowledge-sharing activities.
+- Built relationships with cybersecurity professionals, educators, and industry contributors.
+
+[Explore CyberSec Pakistan](https://www.linkedin.com/company/145229238/)
+
+---
+
 ## Flagship Offensive Security Projects
 
 My most ambitious security engineering projects, built around specialized research, automation, and operational capabilities.
 
 ### 01. SpectreHunt
+
 **File Inclusion & Command Execution Framework**
 
 [Repository →](https://github.com/InayatHussain09/spectrehunt)
@@ -75,6 +131,7 @@ Specialized vulnerability discovery and testing framework featuring endpoint dis
 **Version 5.1.0**
 
 ### 02. Reconic
+
 **Reconnaissance & Vulnerability Detection Engine**
 
 [Repository →](https://github.com/InayatHussain09/reconic)
@@ -86,6 +143,7 @@ Nine-phase reconnaissance pipeline featuring 19 detection modules, 380+ payloads
 **Version 8.1**
 
 ### 03. SpectrePhish
+
 **Phishing Operator Framework for Red Team Operations**
 
 [Repository →](https://github.com/InayatHussain09/spectrephish)
@@ -95,6 +153,7 @@ Nine-phase reconnaissance pipeline featuring 19 detection modules, 380+ payloads
 Campaign operations framework featuring 60 email templates, an 80-asset catalog, target management, landing-page management, operational diagnostics, and reporting.
 
 ### 04. SpectreAD
+
 **Active Directory Attack Path Framework**
 
 [Repository →](https://github.com/InayatHussain09/spectread)
@@ -107,7 +166,7 @@ Adversary simulation framework featuring LDAP/SMB reconnaissance, lockout-aware 
 
 ### Additional Projects
 
-- **BLACKSITE OSINT** — Advanced intelligence gathering and reconnaissance framework.
+- **BLACK SITE OSINT** — Advanced intelligence gathering, passive reconnaissance, external footprint mapping, and intelligence reporting framework.
 - **SocialIntellax** — Modular OSINT and threat intelligence platform with 20+ modules.
 - **20+ Security Tools** — Custom offensive security, OSINT, reconnaissance, and bug bounty utilities.
 
@@ -115,17 +174,21 @@ Adversary simulation framework featuring LDAP/SMB reconnaissance, lockout-aware 
 
 ## Core Expertise
 
-| Offensive Security | Red Team Operations | Security Research |
+| Penetration Testing | Red Team Operations | Cyber Intelligence |
 |---|---|---|
-| Web & API Security | Adversary Simulation | Vulnerability Research |
-| Network & Cloud | C2 Infrastructure | Reverse Engineering |
-| Active Directory | Red Team Tradecraft | Exploit Development |
-| IoT & ICS Security | Intelligence Operations | Malware Development |
-| Wireless Security | Reconnaissance | Windows Internals |
+| Web Application Security | Adversary Simulation | OSINT Investigations |
+| API Security | Red Team Tradecraft | Digital Footprint Analysis |
+| Network Penetration Testing | Active Directory Operations | Threat Intelligence |
+| Cloud Security Assessments | Attack Path Analysis | GEOINT Investigations |
+| Infrastructure Security | Security Assessments | Maritime & Aviation OSINT |
+| Vulnerability Assessment | Operational Security | Adversary TTP Analysis |
+| Wireless Security | Security Validation | Intelligence Reporting |
+
+---
 
 ## Technical Arsenal
 
-**Red Team & Windows**
+**Red Team & Adversary Simulation**
 
 `Cobalt Strike` `Sliver` `BloodHound` `Impacket` `Mimikatz` `NetExec` `Certipy` `Rubeus`
 
@@ -133,47 +196,57 @@ Adversary simulation framework featuring LDAP/SMB reconnaissance, lockout-aware 
 
 `Burp Suite Pro` `Nuclei` `FFuf` `Amass` `Subfinder` `HTTPx` `Katana` `Postman`
 
-**OSINT & Intelligence**
+**OSINT & Cyber Threat Intelligence**
 
-`Maltego` `Shodan` `Google Dorks` `GitHub Intelligence`
+`Maltego` `Shodan` `Google Dorks` `GitHub Intelligence` `SpiderFoot` `theHarvester`
 
-**Programming & Systems**
+**GEOINT & Specialized Intelligence**
 
-`Python` `Bash` `PowerShell` `C` `C++` `Linux` `Windows`
+`Satellite Imagery Analysis` `Geolocation` `AIS Intelligence` `ADS-B Intelligence` `Entity Resolution` `Digital Profiling`
+
+**Programming & Automation**
+
+`Python` `Bash` `PowerShell` `C` `C++` `SQL` `Linux` `Windows`
 
 ---
 
-## Research Focus
+## Research & Professional Focus
 
-- Windows Internals & Low-Level Security
-- Reverse Engineering
-- Malware & Exploit Development
-- Vulnerability & 0-Day Research
-- C / C++ & Systems Programming
-- Advanced C2 Architecture
-- Offensive Security Engineering
+- Advanced Red Team Operations & Adversary Simulation.
+- Enterprise Penetration Testing & Security Assessments.
+- Web Application, API & Network Security.
+- Active Directory Security & Attack Path Analysis.
+- OSINT Investigations & Digital Footprint Analysis.
+- Cyber Threat Intelligence & Adversary Tracking.
+- Geospatial, Maritime & Aviation Intelligence.
+- Security Automation & Open-Source Tool Development.
+- Intelligence-Driven Security Assessments.
+
+---
 
 ## Collaboration
 
-Interested in collaborating with security researchers, red team operators, developers, and technology leaders on:
+Interested in collaborating with cybersecurity professionals, security researchers, red team operators, intelligence analysts, developers, and technology leaders on:
 
-- Offensive Security Research
-- Open-Source Security Engineering
-- Red Team Tool Development
-- Vulnerability Research
-- AI & Cybersecurity
-- Security Automation
+- Advanced Red Team Operations.
+- Penetration Testing & Security Assessments.
+- OSINT & Threat Intelligence Investigations.
+- Open-Source Security Engineering.
+- Reconnaissance & Security Automation.
+- Cybersecurity Education & Community Development.
+- AI & Cybersecurity Initiatives.
+- International Cybersecurity Collaboration.
 
 ---
 
 <div align="center">
 
-**UNDERSTAND THE SYSTEM. ENGINEER THE CAPABILITY.**
+**UNDERSTAND THE THREAT. IDENTIFY THE EXPOSURE. STRENGTHEN THE DEFENSE.**
 
-### BUILD. BREAK. RESEARCH. ENGINEER. REPEAT.
+### THINK. INVESTIGATE. TEST. SECURE.
 
 <a href="https://github.com/InayatHussain09">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6D7,50:102A43,100:080B16&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C6D7,40:123B58,100:050816&height=90&section=footer" width="100%" />
 </a>
 
 </div>
