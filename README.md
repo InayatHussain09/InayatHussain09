@@ -1,55 +1,94 @@
+&#x20;\<div align="center">
 
-<div align="center">
+\<a href="[https://github.com/InayatHussain09](https://github.com/InayatHussain09)">
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:080D1B,35:111C35,70:173B5B,100:08C6D8&height=220&section=header&text=INAYAT%20HUSSAIN&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=OFFENSIVE%20SECURITY%20%2F%20CYBER%20INTELLIGENCE%20%2F%20TECHNOLOGY%20LEADERSHIP&descSize=12&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&color=0:080D1B,35:111C35,70:173B5B,100:08C6D8\&height=220\&section=header\&text=INAYAT%20HUSSAIN\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=40\&desc=OFFENSIVE%20SECURITY%20%2F%20CYBER%20INTELLIGENCE%20%2F%20TECHNOLOGY%20LEADERSHIP\&descSize=12\&descAlignY=65)" width="100%"/>
+\</a>
 
-<a href="https://github.com/InayatHussain09">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,30:0B1930,65:123B58,100:00C6D7&height=200&section=header&text=INAYAT%20HUSSAIN&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=RED%20TEAM%20%7C%20PENETRATION%20TESTING%20%7C%20CYBER%20INTELLIGENCE&descSize=13&descAlignY=62" width="100%" />
-</a>
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=1000&color=00D9F5&center=true&vCenter=true&width=850&lines=Senior+Penetration+Tester;Red+Team+Operator+%7C+Adversary+Simulation;OSINT+Investigator+%7C+Cyber+Threat+Intelligence;Offensive+Security+Engineer;Cybersecurity+Leader+%26+Advisor" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=500&size=17&duration=2800&pause=900&color=36D9E8&center=true&vCenter=true&width=850&lines=Senior+Penetration+Tester;Red+Team+Operator+%7C+Adversary+Simulation;OSINT+Investigator+%7C+Cyber+Threat+Intelligence;Offensive+Security+Engineer;Cybersecurity+Leader+%26+Advisor](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=500\&size=17\&duration=2800\&pause=900\&color=36D9E8\&center=true\&vCenter=true\&width=850\&lines=Senior+Penetration+Tester;Red+Team+Operator+%7C+Adversary+Simulation;OSINT+Investigator+%7C+Cyber+Threat+Intelligence;Offensive+Security+Engineer;Cybersecurity+Leader+%26+Advisor)"/>
 
-**Chief Executive Officer & Chief Operating Officer @ Black Eagle Group**
+\<br/>
+
+### CHIEF EXECUTIVE OFFICER & CHIEF OPERATING OFFICER
+
+**Black Eagle Group**
 
 Senior Penetration Tester · Red Team Operator · Offensive Security Engineer · OSINT Investigator · Cybersecurity Leader & Advisor
 
-[LinkedIn](https://linkedin.com/in/inayat-hussain-chohan/) · [GitHub](https://github.com/InayatHussain09) · [Black Eagle Group](https://www.linkedin.com/company/145420346/) · [CyberSec Pakistan](https://www.linkedin.com/company/145229238/) · [CyberSec International](https://www.linkedin.com/company/145592060/)
+\<br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=InayatHussain09&style=flat-square&color=00C6D7)
+\<a href="[https://linkedin.com/in/inayat-hussain-chohan/](https://linkedin.com/in/inayat-hussain-chohan/)">\<img src="[https://img.shields.io/badge/LINKEDIN-0B1D35?style=for-the-badge&logo=linkedin&logoColor=36D9E8](https://img.shields.io/badge/LINKEDIN-0B1D35?style=for-the-badge\&logo=linkedin\&logoColor=36D9E8)"/>\</a>
+\<a href="[https://github.com/InayatHussain09](https://github.com/InayatHussain09)">\<img src="[https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/GITHUB-111827?style=for-the-badge\&logo=github\&logoColor=FFFFFF)"/>\</a>
+\<a href="[https://www.linkedin.com/company/145420346/](https://www.linkedin.com/company/145420346/)">\<img src="[https://img.shields.io/badge/BLACK_EAGLE_GROUP-102A43?style=for-the-badge&logo=protonmail&logoColor=36D9E8](https://img.shields.io/badge/BLACK_EAGLE_GROUP-102A43?style=for-the-badge\&logo=protonmail\&logoColor=36D9E8)"/>\</a>
+\<a href="[https://www.linkedin.com/company/145229238/](https://www.linkedin.com/company/145229238/)">\<img src="[https://img.shields.io/badge/CYBERSEC_PAKISTAN-123B50?style=for-the-badge&logo=hackthebox&logoColor=FFFFFF](https://img.shields.io/badge/CYBERSEC_PAKISTAN-123B50?style=for-the-badge\&logo=hackthebox\&logoColor=FFFFFF)"/>\</a>
+\<a href="[https://www.linkedin.com/company/145592060/](https://www.linkedin.com/company/145592060/)">\<img src="[https://img.shields.io/badge/CYBERSEC_INTERNATIONAL-192B4A?style=for-the-badge&logo=worldhealthorganization&logoColor=36D9E8](https://img.shields.io/badge/CYBERSEC_INTERNATIONAL-192B4A?style=for-the-badge\&logo=worldhealthorganization\&logoColor=36D9E8)"/>\</a>
 
-</div>
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=InayatHussain09&style=for-the-badge&color=087E91&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=InayatHussain09\&style=for-the-badge\&color=087E91\&label=PROFILE+VIEWS)"/>
+
+\</div>
 
 ---
 
-## About
+## 01 / PROFESSIONAL OVERVIEW
 
 Self-taught **Senior Penetration Tester, Red Team Operator, Offensive Security Engineer, and Cybersecurity Leader & Advisor** with 8 years of hands-on experience across offensive security, penetration testing, adversary simulation, OSINT investigations, and cyber threat intelligence.
 
 My professional focus combines offensive security operations, advanced penetration testing, open-source intelligence investigations, and threat intelligence to identify security weaknesses, assess organizational exposure, investigate digital footprints, and strengthen security capabilities.
 
-### Primary Areas of Expertise
+### PRIMARY AREAS OF EXPERTISE
 
-- **Advanced Red Team Operations & Adversary Simulation**
-- **Senior Penetration Testing & Offensive Security Assessments**
-- **Web Application, API, Network & Cloud Security**
-- **Active Directory & Enterprise Security Assessments**
-- **OSINT Investigations & Digital Footprint Intelligence**
-- **Cyber Threat Intelligence & Adversary TTP Analysis**
-- **GEOINT, Maritime & Aviation Intelligence**
-- **Security Research, Reconnaissance & Automation**
-- **Security Tool Engineering & Development**
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**20+ open-source security tools developed.**
+**01 — OFFENSIVE SECURITY**
+
+- Advanced Red Team Operations & Adversary Simulation
+- Senior Penetration Testing & Offensive Security Assessments
+- Web Application, API, Network & Cloud Security
+- Active Directory & Enterprise Security Assessments
+
+\</td>
+\<td width="50%" valign="top">
+
+**02 — CYBER INTELLIGENCE**
+
+- OSINT Investigations & Digital Footprint Intelligence
+- Cyber Threat Intelligence & Adversary TTP Analysis
+- GEOINT, Maritime & Aviation Intelligence
+- Security Research, Reconnaissance & Automation
+
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2" align="center">
+
+**03 — SECURITY ENGINEERING**
+
+Security Tool Engineering & Development
+
+**20+ OPEN-SOURCE SECURITY TOOLS DEVELOPED**
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## Leadership & Entrepreneurship
+## 02 / LEADERSHIP & ENTREPRENEURSHIP
 
-### Chief Executive Officer & Chief Operating Officer — Black Eagle Group
+### BLACK EAGLE GROUP
 
-*June 2026 – Present | Karachi, Sindh, Pakistan*
+**Chief Executive Officer & Chief Operating Officer — Black Eagle Group**
+
+\<sub>June 2026 – Present | Karachi, Sindh, Pakistan\</sub>
 
 Leading Black Eagle Group's strategic direction, executive operations, organizational development, and business growth across cybersecurity, artificial intelligence, and enterprise technology.
 
-**Key Responsibilities:**
+**KEY RESPONSIBILITIES**
 
 - Corporate strategy, business development, and executive leadership.
 - Organizational management, operational efficiency, and strategic partnerships.
@@ -58,9 +97,9 @@ Leading Black Eagle Group's strategic direction, executive operations, organizat
 - Product engineering, automation, and open-source innovation.
 - Team development and international business relationships.
 
-### Founder — Black Eagle Group
+**Founder — Black Eagle Group**
 
-*March 2026 – May 2026*
+\<sub>March 2026 – May 2026\</sub>
 
 Founded Black Eagle Group, contributing to its early-stage establishment, strategic direction, technology development, and organizational foundation.
 
@@ -69,13 +108,15 @@ Founded Black Eagle Group, contributing to its early-stage establishment, strate
 - Contributed to the initial organizational structure and business vision.
 - Helped establish the technical and operational foundations of the venture.
 
-[Explore Black Eagle Group](https://www.linkedin.com/company/145420346/)
+[EXPLORE BLACK EAGLE GROUP →](https://www.linkedin.com/company/145420346/)
 
 ---
 
-### Chief Executive Officer & Global Lead — CyberSec International
+### CYBERSEC INTERNATIONAL
 
-*December 2026 – Present | Pakistan · Hybrid*
+**Chief Executive Officer & Global Lead — CyberSec International**
+
+\<sub>December 2026 – Present | Pakistan · Hybrid\</sub>
 
 Leading CyberSec International's global vision, strategic direction, organizational development, and expansion of an international cybersecurity ecosystem.
 
@@ -85,19 +126,21 @@ Leading CyberSec International's global vision, strategic direction, organizatio
 - Establishing cross-border collaboration with academic institutions and industry professionals.
 - Expanding access to cybersecurity education and strengthening the global cybersecurity ecosystem.
 
-### Founder — CyberSec International
+**Founder — CyberSec International**
 
-*October 2026 – December 2026*
+\<sub>October 2026 – December 2026\</sub>
 
 Founded CyberSec International with the vision of building an independent global cybersecurity ecosystem connecting students, professionals, researchers, and industry leaders through collaboration, education, and community-driven initiatives.
 
-[Explore CyberSec International](https://www.linkedin.com/company/145592060/)
+[EXPLORE CYBERSEC INTERNATIONAL →](https://www.linkedin.com/company/145592060/)
 
 ---
 
-### Chief Executive Officer | Community Lead — CyberSec Pakistan
+### CYBERSEC PAKISTAN
 
-*May 2026 – Present | Pakistan · Hybrid*
+**Chief Executive Officer | Community Lead — CyberSec Pakistan**
+
+\<sub>May 2026 – Present | Pakistan · Hybrid\</sub>
 
 Leading the vision, strategic direction, executive operations, and nationwide growth of CyberSec Pakistan.
 
@@ -107,9 +150,9 @@ Leading the vision, strategic direction, executive operations, and nationwide gr
 - Connecting students, cybersecurity professionals, researchers, and industry leaders across Pakistan.
 - Creating professional opportunities and strengthening Pakistan's cybersecurity ecosystem through practical learning and community empowerment.
 
-### Founder — CyberSec Pakistan
+**Founder — CyberSec Pakistan**
 
-*January 2026 – May 2026*
+\<sub>January 2026 – May 2026\</sub>
 
 Founded and independently established CyberSec Pakistan, building its vision, foundation, organizational structure, and community ecosystem from the ground up.
 
@@ -118,107 +161,115 @@ Founded and independently established CyberSec Pakistan, building its vision, fo
 - Initiated educational and knowledge-sharing activities.
 - Built relationships with cybersecurity professionals, educators, and industry contributors.
 
-[Explore CyberSec Pakistan](https://www.linkedin.com/company/145229238/)
+[EXPLORE CYBERSEC PAKISTAN →](https://www.linkedin.com/company/145229238/)
 
 ---
 
-## Flagship Offensive Security Projects
+## 03 / FLAGSHIP OFFENSIVE SECURITY PROJECTS
 
 My most ambitious security engineering projects, built around specialized research, automation, and operational capabilities.
 
-### 01. SpectreHunt
+### 01 — SPECTREHUNT
 
 **File Inclusion & Command Execution Framework**
 
-[Repository →](https://github.com/InayatHussain09/spectrehunt)
+[VIEW REPOSITORY →](https://github.com/InayatHussain09/spectrehunt)
 
-`Python` `LFI` `RFI` `RCE` `Path Traversal` `Command Injection`
+`PYTHON` `LFI` `RFI` `RCE` `PATH TRAVERSAL` `COMMAND INJECTION`
 
 Specialized vulnerability discovery and testing framework featuring endpoint discovery, parameter fuzzing, payload mutation, response validation, and vulnerability investigation.
 
-**Version 5.1.0**
+\<sub>VERSION 5.1.0\</sub>
 
-### 02. Reconic
+---
+
+### 02 — RECONIC
 
 **Reconnaissance & Vulnerability Detection Engine**
 
-[Repository →](https://github.com/InayatHussain09/reconic)
+[VIEW REPOSITORY →](https://github.com/InayatHussain09/reconic)
 
-`Bash` `Reconnaissance` `OOB` `Automation` `Vulnerability Detection`
+`BASH` `RECONNAISSANCE` `OOB` `AUTOMATION` `VULNERABILITY DETECTION`
 
 Nine-phase reconnaissance pipeline featuring 19 detection modules, 380+ payloads, out-of-band callback correlation, confidence grading, and regression analysis.
 
-**Version 8.1**
+\<sub>VERSION 8.1\</sub>
 
-### 03. SpectrePhish
+---
+
+### 03 — SPECTREPHISH
 
 **Phishing Operator Framework for Red Team Operations**
 
-[Repository →](https://github.com/InayatHussain09/spectrephish)
+[VIEW REPOSITORY →](https://github.com/InayatHussain09/spectrephish)
 
-`Python` `Campaign Management` `OPSEC` `Landing Pages` `Reporting`
+`PYTHON` `CAMPAIGN MANAGEMENT` `OPSEC` `LANDING PAGES` `REPORTING`
 
 Campaign operations framework featuring 60 email templates, an 80-asset catalog, target management, landing-page management, operational diagnostics, and reporting.
 
-### 04. SpectreAD
+---
+
+### 04 — SPECTREAD
 
 **Active Directory Attack Path Framework**
 
-[Repository →](https://github.com/InayatHussain09/spectread)
+[VIEW REPOSITORY →](https://github.com/InayatHussain09/spectread)
 
-`Python` `Active Directory` `Red Team` `ACL Abuse` `DCSync` `Attack Paths`
+`PYTHON` `ACTIVE DIRECTORY` `RED TEAM` `ACL ABUSE` `DCSYNC` `ATTACK PATHS`
 
 Adversary simulation framework featuring LDAP/SMB reconnaissance, lockout-aware spraying, AS-REP and Kerberoasting, ACE enumeration and abuse across eight edge types, shortest-path-to-Domain-Admin graphing, DRSUAPI replication, DPAPI extraction, and a twelve-stage automated kill chain.
 
-**Version 2.1.0**
-
-### Additional Projects
-
-- **BLACK SITE OSINT** — Advanced intelligence gathering, passive reconnaissance, external footprint mapping, and intelligence reporting framework.
-- **SocialIntellax** — Modular OSINT and threat intelligence platform with 20+ modules.
-- **20+ Security Tools** — Custom offensive security, OSINT, reconnaissance, and bug bounty utilities.
+\<sub>VERSION 2.1.0\</sub>
 
 ---
 
-## Core Expertise
+### ADDITIONAL PROJECTS
 
-| Penetration Testing | Red Team Operations | Cyber Intelligence |
-|---|---|---|
-| Web Application Security | Adversary Simulation | OSINT Investigations |
-| API Security | Red Team Tradecraft | Digital Footprint Analysis |
-| Network Penetration Testing | Active Directory Operations | Threat Intelligence |
-| Cloud Security Assessments | Attack Path Analysis | GEOINT Investigations |
-| Infrastructure Security | Security Assessments | Maritime & Aviation OSINT |
-| Vulnerability Assessment | Operational Security | Adversary TTP Analysis |
-| Wireless Security | Security Validation | Intelligence Reporting |
+| PROJECT                | SPECIALIZATION                                                                                                             |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| **BLACK SITE OSINT**   | Advanced intelligence gathering, passive reconnaissance, external footprint mapping, and intelligence reporting framework. |
+| **SocialIntellax**     | Modular OSINT and threat intelligence platform with 20+ modules.                                                           |
+| **20+ Security Tools** | Custom offensive security, OSINT, reconnaissance, and bug bounty utilities.                                                |
 
 ---
 
-## Technical Arsenal
+## 04 / CORE EXPERTISE
 
-**Red Team & Adversary Simulation**
+\<table> \<tr> \<th align="left">PENETRATION TESTING\</th> \<th align="left">RED TEAM OPERATIONS\</th> \<th align="left">CYBER INTELLIGENCE\</th> \</tr> \<tr> \<td>Web Application Security\</td> \<td>Adversary Simulation\</td> \<td>OSINT Investigations\</td> \</tr> \<tr> \<td>API Security\</td> \<td>Red Team Tradecraft\</td> \<td>Digital Footprint Analysis\</td> \</tr> \<tr> \<td>Network Penetration Testing\</td> \<td>Active Directory Operations\</td> \<td>Threat Intelligence\</td> \</tr> \<tr> \<td>Cloud Security Assessments\</td> \<td>Attack Path Analysis\</td> \<td>GEOINT Investigations\</td> \</tr> \<tr> \<td>Infrastructure Security\</td> \<td>Security Assessments\</td> \<td>Maritime & Aviation OSINT\</td> \</tr> \<tr> \<td>Vulnerability Assessment\</td> \<td>Operational Security\</td> \<td>Adversary TTP Analysis\</td> \</tr> \<tr> \<td>Wireless Security\</td> \<td>Security Validation\</td> \<td>Intelligence Reporting\</td> \</tr> \</table>
+
+---
+
+## 05 / TECHNICAL ARSENAL
+
+### RED TEAM & ADVERSARY SIMULATION
+
+\<img src="[https://skillicons.dev/icons?i=linux,bash,powershell,python&theme=dark](https://skillicons.dev/icons?i=linux,bash,powershell,python\&theme=dark)" />
 
 `Cobalt Strike` `Sliver` `BloodHound` `Impacket` `Mimikatz` `NetExec` `Certipy` `Rubeus`
 
-**Web & Application Security**
+### WEB & APPLICATION SECURITY
+
+\<img src="[https://skillicons.dev/icons?i=burpsuite,postman,js,php&theme=dark](https://skillicons.dev/icons?i=burpsuite,postman,js,php\&theme=dark)" />
 
 `Burp Suite Pro` `Nuclei` `FFuf` `Amass` `Subfinder` `HTTPx` `Katana` `Postman`
 
-**OSINT & Cyber Threat Intelligence**
+### OSINT & CYBER THREAT INTELLIGENCE
 
 `Maltego` `Shodan` `Google Dorks` `GitHub Intelligence` `SpiderFoot` `theHarvester`
 
-**GEOINT & Specialized Intelligence**
+### GEOINT & SPECIALIZED INTELLIGENCE
 
 `Satellite Imagery Analysis` `Geolocation` `AIS Intelligence` `ADS-B Intelligence` `Entity Resolution` `Digital Profiling`
 
-**Programming & Automation**
+### PROGRAMMING & AUTOMATION
+
+\<img src="[https://skillicons.dev/icons?i=python,bash,powershell,c,cpp,mysql,linux,windows&theme=dark](https://skillicons.dev/icons?i=python,bash,powershell,c,cpp,mysql,linux,windows\&theme=dark)" />
 
 `Python` `Bash` `PowerShell` `C` `C++` `SQL` `Linux` `Windows`
 
 ---
 
-## Research & Professional Focus
+## 06 / RESEARCH & PROFESSIONAL FOCUS
 
 - Advanced Red Team Operations & Adversary Simulation.
 - Enterprise Penetration Testing & Security Assessments.
@@ -232,7 +283,7 @@ Adversary simulation framework featuring LDAP/SMB reconnaissance, lockout-aware 
 
 ---
 
-## Collaboration
+## 07 / COLLABORATION
 
 Interested in collaborating with cybersecurity professionals, security researchers, red team operators, intelligence analysts, developers, and technology leaders on:
 
@@ -247,14 +298,26 @@ Interested in collaborating with cybersecurity professionals, security researche
 
 ---
 
-<div align="center">
+\<div align="center">
 
-**UNDERSTAND THE THREAT. IDENTIFY THE EXPOSURE. STRENGTHEN THE DEFENSE.**
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:08101F,50:123B58,100:00C6D7&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:08101F,50:123B58,100:00C6D7\&height=3\&section=header)" width="100%"/>
 
-### THINK. INVESTIGATE. TEST. SECURE.
+\<br/>
 
-<a href="https://github.com/InayatHussain09">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C6D7,40:123B58,100:050816&height=90&section=footer" width="100%" />
-</a>
+### UNDERSTAND THE THREAT.
 
-</div>
+### IDENTIFY THE EXPOSURE.
+
+### STRENGTHEN THE DEFENSE.
+
+\<br/>
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=17&duration=3000&pause=1000&color=36D9E8&center=true&vCenter=true&width=600&lines=THINK.+INVESTIGATE.+TEST.+SECURE](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=600\&size=17\&duration=3000\&pause=1000\&color=36D9E8\&center=true\&vCenter=true\&width=600\&lines=THINK.+INVESTIGATE.+TEST.+SECURE)."/>
+
+\<br/>
+
+\<a href="[https://github.com/InayatHussain09](https://github.com/InayatHussain09)">
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:00C6D7,45:123B58,100:080D1B&height=90&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:00C6D7,45:123B58,100:080D1B\&height=90\&section=footer)" width="100%"/>
+\</a>
+
+\</div>
